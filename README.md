@@ -370,10 +370,6 @@ Claude Blog runs inside Claude Code, so your drafts are sent to Claude, the same
 | Project | What it does |
 |---|---|
 | [Claude SEO](https://github.com/mohsinali373/claude-seo) | SEO audits for Google and AI search, with 19 specialist agents |
-| [Claude Obsidian](https://github.com/mohsinali373/claude-obsidian) | An AI second brain that turns your sources into a linked Obsidian wiki |
-| [Claude Ads](https://github.com/mohsinali373/claude-ads) | Paid ads audits across 12 platforms, from Google and Meta to TikTok |
-| [Claude Banana](https://github.com/mohsinali373/banana-claude) | AI image generation for posts and social previews |
-| [FLOW](https://github.com/mohsinali373/flow) | An evidence-led SEO framework with AI prompts (CC BY 4.0) |
 
 **Docs:** [Installation](docs/INSTALLATION.md) · [Commands](docs/COMMANDS.md) · [Architecture](docs/ARCHITECTURE.md) · [Templates](docs/TEMPLATES.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [MCP integration](docs/MCP-INTEGRATION.md) · [Publishing](docs/PUBLISHING.md) · [Security](.github/SECURITY.md) · [Citation](CITATION.cff)
 
