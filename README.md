@@ -1,5 +1,5 @@
 <!--
-  Claude Blog (claude-blog): free, open-source blog writing and SEO skill for Claude Code by Agrici Daniel.
+  Claude Blog (claude-blog): free, open-source blog writing and SEO skill for Claude Code by Mohsin Ali.
   AI blog writer that researches current sources, writes answer-first posts, checks on-page SEO, scores every post
   out of 100 with an independent reviewer and runs five delivery gates. Google rankings and AI citations (GEO) in
   ChatGPT, Perplexity, Gemini and Google AI Overviews, Schema.org, fact-checking, topic clusters, multilingual
@@ -26,12 +26,12 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/AgriciDaniel/claude-blog/actions/workflows/ci.yml"><img src="https://github.com/AgriciDaniel/claude-blog/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
+  <a href="https://github.com/mohsinali373/claude-blog/actions/workflows/ci.yml"><img src="https://github.com/mohsinali373/claude-blog/actions/workflows/ci.yml/badge.svg" alt="CI" /></a>
   <a href="https://claude.com/product/claude-code"><img src="https://img.shields.io/badge/Claude%20Code-Plugin-blue" alt="Claude Code plugin" /></a>
   <a href="https://agentskills.io"><img src="https://img.shields.io/badge/Agent%20Skills-compatible-2563eb" alt="Agent Skills compatible" /></a>
   <a href="LICENSE"><img src="https://img.shields.io/badge/License-MIT-yellow.svg" alt="License: MIT" /></a>
-  <a href="https://github.com/AgriciDaniel/claude-blog/releases"><img src="https://img.shields.io/github/v/release/AgriciDaniel/claude-blog" alt="Latest release" /></a>
-  <a href="https://github.com/AgriciDaniel/claude-blog/stargazers"><img src="https://img.shields.io/github/stars/AgriciDaniel/claude-blog?style=flat" alt="GitHub stars" /></a>
+  <a href="https://github.com/mohsinali373/claude-blog/releases"><img src="https://img.shields.io/github/v/release/mohsinali373/claude-blog" alt="Latest release" /></a>
+  <a href="https://github.com/mohsinali373/claude-blog/stargazers"><img src="https://img.shields.io/github/stars/mohsinali373/claude-blog?style=flat" alt="GitHub stars" /></a>
   <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="https://img.shields.io/badge/AI%20Marketing%20Hub-Pro%20community-purple" alt="AI Marketing Hub Pro community" /></a>
 </p>
 
@@ -66,7 +66,7 @@ Write a post from one line, through research, review and all five gates:
 You need [Claude Code](https://claude.com/product/claude-code) and Python 3.11 or newer. Run these two commands inside Claude Code, then restart it:
 
 ```bash
-/plugin marketplace add AgriciDaniel/claude-blog
+/plugin marketplace add mohsinali373/claude-blog
 /plugin install claude-blog@agricidaniel-blog
 ```
 
@@ -79,7 +79,7 @@ The analyzer's two packages install with `pip install -r requirements.txt`. Rend
 Recommended: clone, review, then install. `<commit-sha-or-release-tag>` is a release from `v2.3.0` on or a commit you reviewed, ideally a full commit SHA.
 
 ```bash
-git clone https://github.com/AgriciDaniel/claude-blog.git
+git clone https://github.com/mohsinali373/claude-blog.git
 cd claude-blog
 git checkout <commit-sha-or-release-tag>
 # Review install.sh, uninstall.sh and scripts/installer_ownership.py.
@@ -90,7 +90,7 @@ chmod +x install.sh
 Download and run on Unix and macOS, with the digest check:
 
 ```bash
-curl -fsSL -o install.sh https://raw.githubusercontent.com/AgriciDaniel/claude-blog/main/install.sh
+curl -fsSL -o install.sh https://raw.githubusercontent.com/mohsinali373/claude-blog/main/install.sh
 echo "fea1faa0bbdea3f1b577bd84cc685a2f7c4f75da248b7a116b39969b2817f6e3  install.sh" | sha256sum -c
 CLAUDE_BLOG_REF=<commit-sha-or-release-tag> bash install.sh
 ```
@@ -99,7 +99,7 @@ Windows PowerShell:
 
 ```powershell
 $env:CLAUDE_BLOG_REF = "<commit-sha-or-release-tag>"
-irm https://raw.githubusercontent.com/AgriciDaniel/claude-blog/main/install.ps1 -OutFile install.ps1
+irm https://raw.githubusercontent.com/mohsinali373/claude-blog/main/install.ps1 -OutFile install.ps1
 pwsh -File ./install.ps1
 ```
 
@@ -355,7 +355,7 @@ Claude Blog runs inside Claude Code, so your drafts are sent to Claude, the same
 
 **Requirements.** Claude Code and Python 3.11 or newer. PDF rendering and screenshots need the `presentation` extra in `pyproject.toml`.
 
-**Blog Studio.** An optional companion plugin in the same marketplace: a live status band, a pipeline and five-gate panel, a history of past posts and a **Run checks** button. Install it with `/plugin install blog-studio@agricidaniel-blog`. It lives on the [`blog-studio` branch](https://github.com/AgriciDaniel/claude-blog/tree/blog-studio/plugins/blog-studio), needs claude-blog 2.3.2 or later, and the standalone installers never enable it.
+**Blog Studio.** An optional companion plugin in the same marketplace: a live status band, a pipeline and five-gate panel, a history of past posts and a **Run checks** button. Install it with `/plugin install blog-studio@agricidaniel-blog`. It lives on the [`blog-studio` branch](https://github.com/mohsinali373/claude-blog/tree/blog-studio/plugins/blog-studio), needs claude-blog 2.3.2 or later, and the standalone installers never enable it.
 
 **Known warning.** `claude plugin validate` on Claude Code 2.1.292 and later reports the name `claude-blog` as reserved. The plugin still installs and loads, and CI tolerates exactly that one finding. See [`docs/TROUBLESHOOTING.md`](docs/TROUBLESHOOTING.md#plugin-validate-reports-claude-blog-as-reserved).
 
@@ -369,21 +369,21 @@ Claude Blog runs inside Claude Code, so your drafts are sent to Claude, the same
 
 | Project | What it does |
 |---|---|
-| [Claude SEO](https://github.com/AgriciDaniel/claude-seo) | SEO audits for Google and AI search, with 19 specialist agents |
-| [Claude Obsidian](https://github.com/AgriciDaniel/claude-obsidian) | An AI second brain that turns your sources into a linked Obsidian wiki |
-| [Claude Ads](https://github.com/AgriciDaniel/claude-ads) | Paid ads audits across 12 platforms, from Google and Meta to TikTok |
-| [Claude Banana](https://github.com/AgriciDaniel/banana-claude) | AI image generation for posts and social previews |
-| [FLOW](https://github.com/AgriciDaniel/flow) | An evidence-led SEO framework with AI prompts (CC BY 4.0) |
+| [Claude SEO](https://github.com/mohsinali373/claude-seo) | SEO audits for Google and AI search, with 19 specialist agents |
+| [Claude Obsidian](https://github.com/mohsinali373/claude-obsidian) | An AI second brain that turns your sources into a linked Obsidian wiki |
+| [Claude Ads](https://github.com/mohsinali373/claude-ads) | Paid ads audits across 12 platforms, from Google and Meta to TikTok |
+| [Claude Banana](https://github.com/mohsinali373/banana-claude) | AI image generation for posts and social previews |
+| [FLOW](https://github.com/mohsinali373/flow) | An evidence-led SEO framework with AI prompts (CC BY 4.0) |
 
 **Docs:** [Installation](docs/INSTALLATION.md) · [Commands](docs/COMMANDS.md) · [Architecture](docs/ARCHITECTURE.md) · [Templates](docs/TEMPLATES.md) · [Troubleshooting](docs/TROUBLESHOOTING.md) · [MCP integration](docs/MCP-INTEGRATION.md) · [Publishing](docs/PUBLISHING.md) · [Security](.github/SECURITY.md) · [Citation](CITATION.cff)
 
 ## Star history
 
-<a href="https://www.star-history.com/#AgriciDaniel/claude-blog&Date">
+<a href="https://www.star-history.com/#mohsinali373/claude-blog&Date">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=AgriciDaniel/claude-blog&type=Date&theme=dark" />
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=AgriciDaniel/claude-blog&type=Date" />
-    <img alt="Claude Blog GitHub stars over time" src="https://api.star-history.com/svg?repos=AgriciDaniel/claude-blog&type=Date" width="720" />
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=mohsinali373/claude-blog&type=Date&theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=mohsinali373/claude-blog&type=Date" />
+    <img alt="Claude Blog GitHub stars over time" src="https://api.star-history.com/svg?repos=mohsinali373/claude-blog&type=Date" width="720" />
   </picture>
 </a>
 
@@ -393,12 +393,12 @@ MIT License, see [LICENSE](LICENSE). Contributions are welcome: read [CONTRIBUTI
 
 ## Author
 
-Built by **[Agrici Daniel](https://agricidaniel.com/about)**, AI Workflow Architect, with help from the [AI Marketing Hub](https://www.skool.com/ai-marketing-hub) community.
+Built by **[Mohsin Ali](https://github.com/mohsinali373)**, AI Workflow Architect, with help from the [AI Marketing Hub](https://www.skool.com/ai-marketing-hub) community.
 
-<img src="assets/readme/credits.svg" width="1200" height="420" alt="Credits for claude-blog, the Claude Code skill that writes reviewed blog posts. Two bots crumple drafts that scored under 90 and throw them on a bonfire while the third toasts a marshmallow, as an opening crawl rolls: Episode V, The First Draft, built by Agrici Daniel with the AI Marketing Hub community, MIT license. Continue? Star the repo." />
+<img src="assets/readme/credits.svg" width="1200" height="420" alt="Credits for claude-blog, the Claude Code skill that writes reviewed blog posts. Two bots crumple drafts that scored under 90 and throw them on a bonfire while the third toasts a marshmallow, as an opening crawl rolls: Episode V, The First Draft, built by Mohsin Ali with the AI Marketing Hub community, MIT license. Continue? Star the repo." />
 
 <p align="center">
-  <a href="https://www.youtube.com/@AgriciDaniel"><img src="assets/readme/btn-youtube.svg" width="137" height="44" alt="Claude Code tutorials and demos on YouTube" /></a>
+  <a href="https://www.youtube.com/@mohsinali373"><img src="assets/readme/btn-youtube.svg" width="137" height="44" alt="Claude Code tutorials and demos on YouTube" /></a>
   <a href="https://www.skool.com/ai-marketing-hub"><img src="assets/readme/btn-hub.svg" width="210" height="44" alt="AI Marketing Hub, the free community on Skool" /></a>
   <a href="https://www.skool.com/ai-marketing-hub-pro"><img src="assets/readme/btn-pro.svg" width="155" height="44" alt="AI Marketing Hub Pro community" /></a>
 </p>

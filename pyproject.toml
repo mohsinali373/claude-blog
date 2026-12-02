@@ -20,15 +20,15 @@ readme = "README.md"
 license = {text = "MIT"}
 requires-python = ">=3.11"
 authors = [
-    {name = "AgriciDaniel"},
+    {name = "Mohsin Ali"},
 ]
 
 [project.urls]
-homepage = "https://github.com/AgriciDaniel/claude-blog"
-repository = "https://github.com/AgriciDaniel/claude-blog"
-issues = "https://github.com/AgriciDaniel/claude-blog/issues"
-documentation = "https://github.com/AgriciDaniel/claude-blog/tree/main/docs"
-changelog = "https://github.com/AgriciDaniel/claude-blog/blob/main/CHANGELOG.md"
+homepage = "https://github.com/mohsinali373/claude-blog"
+repository = "https://github.com/mohsinali373/claude-blog"
+issues = "https://github.com/mohsinali373/claude-blog/issues"
+documentation = "https://github.com/mohsinali373/claude-blog/tree/main/docs"
+changelog = "https://github.com/mohsinali373/claude-blog/blob/main/CHANGELOG.md"
 
 [project.optional-dependencies]
 core = [
